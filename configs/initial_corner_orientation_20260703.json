@@ -1,0 +1,79 @@
+{
+  "description": "Corner-order normalization for the first usable Event-RGBD calibration set. Apply to outputs/selected_initial_20260703 before stereo calibration.",
+  "pattern_cols": 9,
+  "pattern_rows": 6,
+  "orientation_by_pair_id": {
+    "data703_11_midleft_mid_000002": {
+      "event": "flip_v",
+      "rgb": "flip_h"
+    },
+    "data703_13_left_mid_000000": {
+      "event": "flip_v",
+      "rgb": "flip_h"
+    },
+    "data703_14_right_mid_000001": {
+      "event": "flip_h",
+      "rgb": "flip_v"
+    },
+    "data703_15_midup_mid_000000": {
+      "event": "rot180",
+      "rgb": "rot180"
+    },
+    "data703_17_up_mid_000000": {
+      "event": "id",
+      "rgb": "rot180"
+    },
+    "data703_18_down_mid_000000": {
+      "event": "rot180",
+      "rgb": "id"
+    },
+    "data703_20_rollmidleft_close_000000": {
+      "event": "id",
+      "rgb": "id"
+    },
+    "data703_21_rollmidright_close_000000": {
+      "event": "id",
+      "rgb": "id"
+    },
+    "data703_22_rollleft_close_000000": {
+      "event": "id",
+      "rgb": "id"
+    },
+    "data703_23_rollright_close_000001": {
+      "event": "id",
+      "rgb": "id"
+    },
+    "data702_1_center_close_000001": {
+      "event": "rot180",
+      "rgb": "rot180"
+    },
+    "data702_3_midright_close_000000": {
+      "event": "rot180",
+      "rgb": "rot180"
+    },
+    "data702_4_left_close_000001": {
+      "event": "rot180",
+      "rgb": "id"
+    },
+    "data702_5_right_close_000002": {
+      "event": "rot180",
+      "rgb": "rot180"
+    },
+    "data702_6_midup_close_000000": {
+      "event": "flip_h",
+      "rgb": "flip_h"
+    },
+    "data702_7_middown_close_000000": {
+      "event": "rot180",
+      "rgb": "rot180"
+    },
+    "data702_8_up_close_000000": {
+      "event": "rot180",
+      "rgb": "rot180"
+    },
+    "data702_9_down_close_000000": {
+      "event": "rot180",
+      "rgb": "rot180"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "pattern_cols": 9,
+  "pattern_rows": 6,
+  "square_size_mm": 21.56,
+  "event_width": 1280,
+  "event_height": 720,
+  "event_window_before_us": 10000,
+  "event_window_after_us": 10000,
+  "min_valid_pairs": 15,
+  "rgb_glob": "frame/*_rgb.jpg",
+  "sync_csv": "frame/sync_timestamps.csv",
+  "event_dir": "event"
+}
